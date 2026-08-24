@@ -1,0 +1,30 @@
+PRIVACY POLICY — The Honeydo Reminder 3.0
+
+Last updated: August 24, 2026
+
+This Privacy Policy describes how The Honeydo Reminder 3.0 ("the App", "we", "us") collects, uses, and protects information when you use our mobile application.
+
+1. INFORMATION WE COLLECT
+
+Account Information
+If you choose to sign in with Google, we receive your basic Google account profile information (name, email address, profile picture) solely to identify your account within the App.
+
+Household & Task Data
+If you create or join a shared household, your tasks, task titles, descriptions, completion status, assigned member, and completion photos may be stored in our cloud database (Supabase) so they can be synced between household members in real time.
+
+Local Data
+If you do not use the household/sharing feature, your tasks are stored only on your device using local storage and are never transmitted to any server.
+
+Photos
+If you attach a completion photo to a task, that photo is stored locally on your device and, if you are part of a shared household, uploaded to our cloud database so other household members can view it.
+
+Push Notification Tokens
+If you enable notifications, a device token (Firebase Cloud Messaging) may be collected to deliver reminders and nudges from household members to your device.
+
+2. HOW WE USE INFORMATION
+
+We use the information collected to:
+- Provide and maintain core app functionality (task creation, tracking, reminders)
+- Sync tasks between members of a shared household in real time
+- Send local and push notifications and reminders you configure
+- Identify your account when using sign-in features
